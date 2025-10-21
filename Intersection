@@ -1,0 +1,12 @@
+import java.util.stream.*;
+import java.util.*;
+public class Frhn
+{
+	public static void main(String[] args) {
+		
+	List<Integer>list1=List.of(0,2,3,4,5,6,7,89);
+	List<Integer>list2=List.of(1,11,3,77,5,6,7,89,0);
+	List<Integer> result=list1.stream().filter(list2::contains).toList();
+	System.out.println(result);
+	}
+}
